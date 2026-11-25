@@ -1,0 +1,15 @@
+/.venv/
+/.build-venv/
+/build/
+/dist/
+/logs/
+__pycache__/
+*.py[cod]
+*.spec
+*.bak
+*.exe
+*.zip
+*.log
+.env*
+settings.json
+*-diagnostic.json
