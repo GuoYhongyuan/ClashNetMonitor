@@ -9,7 +9,9 @@
 
 ## 在另一台电脑上使用
 
-登录有仓库访问权限的 GitHub 账号，从 [Releases](https://github.com/GuoYhongyuan/ClashNetMonitor/releases/latest) 下载 Windows x64 压缩包，解压后运行 `ClashNetMonitor.exe`。按下方说明填写那台电脑的 Clash Verge 控制地址和密钥。需要显示 Codex 余量时，在那台电脑上打开并登录 Codex Desktop。
+从 [Releases](https://github.com/GuoYhongyuan/ClashNetMonitor/releases/latest) 下载 Windows x64 压缩包，解压后运行 `ClashNetMonitor.exe`。如需监控 Clash，请按下方说明填写本机的控制地址和密钥；如未安装 Clash，仍可使用本机网络模式。
+
+Codex 额度是可选功能。请在本机打开并登录 Codex Desktop；工具使用本机 Codex 的认证状态查询额度，不要求在工具里另填账号或令牌。
 
 ## 从源码运行
 
@@ -33,7 +35,7 @@ py -3.13 -m venv .venv
 %LOCALAPPDATA%\ClashNetMonitor\settings.json
 ```
 
-该文件可能包含本机 Clash API 密钥。其他电脑应各自填写配置。
+该文件可能包含本机 Clash API 密钥。其他电脑应各自填写配置；请不要上传该文件或在公开 Issue 中粘贴未经脱敏的日志、IP 地址或密钥。
 
 ## 首次配置
 
@@ -78,3 +80,7 @@ if ($LASTEXITCODE -ne 0) { throw "监控恢复测试未通过" }
 ```
 
 打包前应在目标电脑上验证 API 端口、DPI 缩放和任务栏位置。
+
+## 许可证
+
+本项目源码采用 [MIT 许可证](LICENSE)。第三方依赖及打包运行时组件仍适用各自的许可证。本项目不是 Clash Verge、Mihomo 或 OpenAI 的官方产品。

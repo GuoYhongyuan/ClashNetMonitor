@@ -12,4 +12,7 @@ __pycache__/
 *.log
 .env*
 settings.json
+settings.json.*
+monitor.log.*
+auth.json
 *-diagnostic.json
